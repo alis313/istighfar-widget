@@ -1,3 +1,6 @@
-# Istighfar widget (Android)
-Static image widget (res/drawable-nodpi/istighfar_card.png) - resizable, about 4x2 cells.
-Build: push to GitHub, the workflow builds app-debug.apk (Actions > Artifacts).
+# ذکر و متن - Android widget
+
+- Open the app from its icon: add/edit texts, choose font, colors, border, transparency, size; live preview on top.
+- Add the widget from the home-screen Widgets list. Tapping the widget does nothing (never opens the app).
+- Settings apply to the widget when you leave the app or press "اعمال روی ویجت".
+- Build: push to GitHub; Actions builds app-debug.apk (Artifacts).
